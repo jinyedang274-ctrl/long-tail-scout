@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Long-Tail Scout</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Long-Tail Scout</h1>
+    <p class="tagline">Solana long-tail token research memos, watchlist monitoring and wallet checks.</p>
+  </header>
+
+  <main>
+    <section id="memo-section">
+      <h2>Research memo</h2>
+      <form id="memo-form">
+        <input id="token-address" type="text" placeholder="Paste a Solana token address" autocomplete="off" spellcheck="false" />
+        <button type="submit">Generate memo</button>
+      </form>
+      <div id="memo-result" class="panel"><p class="empty">No memo yet. Paste a token address above.</p></div>
+      <p class="attribution">Data by CoinGecko API</p>
+    </section>
+
+    <section id="watchlist-section">
+      <h2>Watchlist</h2>
+      <form id="watchlist-form">
+        <input id="watchlist-address" type="text" placeholder="Paste a Solana token address to watch" autocomplete="off" spellcheck="false" />
+        <button type="submit">Add to watchlist</button>
+        <button type="button" id="poll-now">Poll now</button>
+      </form>
+      <div id="watchlist" class="panel"><p class="empty">Watchlist is empty.</p></div>
+      <p class="attribution">Data by CoinGecko API</p>
+    </section>
+
+    <section id="alerts-section">
+      <h2>Alerts</h2>
+      <div id="alerts" class="panel"><p class="empty">No alerts yet.</p></div>
+      <p class="attribution">Data by CoinGecko API</p>
+    </section>
+
+    <section id="wallet-section">
+      <h2>Wallet check</h2>
+      <form id="wallet-form">
+        <input id="wallet-address" type="text" placeholder="Paste a Solana wallet address" autocomplete="off" spellcheck="false" />
+        <button type="submit">Check wallet</button>
+      </form>
+      <div id="wallet-result" class="panel"><p class="empty">No wallet checked yet. Read-only — no connection, no signing, no funds moved.</p></div>
+      <p class="attribution">Data by CoinGecko API</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Long-Tail Scout — research only, not financial advice. Data by CoinGecko API</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
